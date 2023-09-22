@@ -1,0 +1,1 @@
+Tijdens het bouwen van onze profielkaart hebben we zelf kennis en ervaring opgedaan. Deze kennis heb ik meegenomen naar de squad-page opdracht. In het begin vond ik het moeilijk om data uit Prismic te halen, dus vroeg ik Tolga om hulp. Samen hebben we op school alle slices gemaakt en data uit Prismic gehaald, met behulp van ons datamodel.
